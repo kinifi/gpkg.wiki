@@ -3,6 +3,8 @@ GPKG is powered by REDIS. Its a simple key-value in memory database that is very
 
 ---------
 
+Setting up Redis on OSX
+
 ```
 brew install redis
 ```
