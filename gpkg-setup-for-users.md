@@ -1,8 +1,8 @@
-##Downloading Binaries
+## Downloading Binaries
 
 Download the Binaries from the Releases Tab on the Github homepage or [Here](https://github.com/kinifi/gpkg/releases)
 
-##Alias'
+## Alias'
 
 OSX Instructions: 
 
