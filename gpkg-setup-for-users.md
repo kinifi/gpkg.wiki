@@ -23,7 +23,6 @@ alias htdocs="cd /Applications/XAMPP/htdocs/"
 ```
 6. Open up your terminal.app and type this command:
 ```
-if [ -s ~/.bashrc ]; then
 source ~/.bashrc;
 ```
 7. Everything should be working now. Restart Terminal if you haven't already
